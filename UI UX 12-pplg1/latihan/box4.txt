@@ -1,0 +1,98 @@
+HTML
+
+<Header>
+<header class="hero">
+    <div class="hero-content">
+        <h1>Hi, I'm <span class="highlight">Natsuki</span> 👋</h1>
+        <p class="subtitle">A passionate web developer & designer crafting beautiful experiences.</p>
+    <div class="cta-buttons">
+        <a href="#" class="btn primary">View My Projects</a>
+        <a href="#" class="btn secondary">Contact Me</a>
+    </div>
+    </div>
+    <div class="hero-image">
+        <img src="img/profile.jpeg" alt="Natsuki Profile Picture">
+    </div>
+</header> 
+
+CSS 
+
+<header>
+/* header / hero section */
+.hero {
+  width: 100%;
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background: linear-gradient(135deg, #a8edea 0%, #43cea2 100%); /* tosca gradient */
+  color: #222;
+  padding: 50px;
+  box-sizing: border-box;
+}
+
+.hero-content {
+  max-width: 600px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.hero .highlight {
+  color: #009688; /* tosca utama */
+}
+
+.subtitle {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.cta-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.btn {
+  padding: 12px 24px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn.primary {
+  background-color: #009688; /* tosca */
+  color: white;
+}
+
+.btn.primary:hover {
+  background-color: #00796b; /* lebih gelap saat hover */
+}
+
+.btn.secondary {
+  border: 2px solid #009688;
+  color: #009688;
+  background-color: transparent;
+}
+
+.btn.secondary:hover {
+  background-color: #009688;
+  color: white;
+}
+
+.hero-image img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  transition: transform 0.4s ease;
+}
+
+.hero-image img:hover {
+  transform: scale(1.05);
+}

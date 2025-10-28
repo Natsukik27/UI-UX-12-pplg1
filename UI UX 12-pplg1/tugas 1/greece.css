@@ -1,0 +1,47 @@
+.greece {
+  position: absolute;
+  width: 400px;
+  height: 250px;
+  display: flex;
+  flex-direction: column; /* Garis horizontal */
+  border: 2px solid black;
+  overflow: hidden;
+}
+
+
+.garis {
+  flex: 1;
+}
+
+.biru { background-color: blue; }
+.putih { background-color: white; }
+
+/* Kotak biru di kiri atas */
+.kotak {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: blue;
+  width: 45%;
+  height: 45%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Salib putih di dalam kotak */
+.salib {
+  position: absolute;
+  background-color: white;
+  border: 1px solid;
+}
+
+.salib.vertikal {
+  width: 20%;
+  height: 100%;
+}
+
+.salib.horizontal {
+  height: 20%;
+  width: 100%;
+}

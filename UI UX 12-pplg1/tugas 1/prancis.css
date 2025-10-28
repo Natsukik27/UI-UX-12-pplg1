@@ -1,0 +1,15 @@
+.prancis {
+  display: flex; /* Garis vertikal dari kiri ke kanan */
+  width: 480px;
+  height: 320px;
+  border: 2px solid #000;
+}
+
+.garis {
+  flex: 1;
+}
+
+/* Warna bendera Prancis */
+.biru { background: #0055A4; }
+.putih { background: white; }
+.merah { background: #EF4135; }
